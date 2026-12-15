@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty family cannot satisfy covering on a positive ground set, so the minimum deficit is witnessed by actual choices.",
+      "clause": "source-result",
+      "conclusion": "The target asks for the universal deficit of three and a three-point hole when the deficit is attained.",
+      "definitions": "The condition of not always missing four points, together with always missing at least three, means some pair misses exactly three.",
+      "dependencies": "Natural cardinality inequalities express minimum deficit without choosing arbitrary values when hypotheses fail.",
+      "hypotheses": "The family is covering, downward closed and four-wise union, as set in Section two.",
+      "nonvacuity": "On five points the singleton downset has a tight pair-union deficit of three and every triple of points is a hole.",
+      "quantifiers": "The bounds apply to every pair of members, and the existence conclusion applies when the universal bound of four fails.",
+      "scope_and_credit": "This is Observation two dot four on page three, with its maximal-deficit convention converted to equivalent quantifiers.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fb4954ed2a160a6293845ed23ab44a532b9a5a802ce131ad11b8399a4f7652e0",
+  "repository": "lean4human/L4H-20261215-013600-8DC2-FourWiseDeficitHole",
+  "reviewer_operation": "site-review-reMosBRn1wLCAaOakMWW-4FzSZ_ehvIXsu-kvzZBnTI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 2, Observation 2.4, page 3 against the frozen source and its definitions. The conjunction records both parts of the observation, including the conditional existence of a hole.",
+  "source_digest": "790a7a60d5fd2ed181a35cb40971b9afe0d79fb9f8cf3d27fae4749aa6508ae6",
+  "target_id": "proposition"
+}
