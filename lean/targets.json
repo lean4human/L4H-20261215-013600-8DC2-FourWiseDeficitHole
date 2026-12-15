@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fdacb41bc76bc9ba4edbeab67bcdc5534fa6c09e58eb3c7abc1cd3de8bbd48cb",
-      "source": {
-        "revision": "d33694b8396620369fa9f6105a36a7c17d5155e8",
-        "path": "README.md",
-        "sha256": "790a7a60d5fd2ed181a35cb40971b9afe0d79fb9f8cf3d27fae4749aa6508ae6",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 2, Observation 2.4, page 3",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "For a covering four-wise union downset, any two members miss at least three points. If some pair misses exactly three points, the family has a three-point hole.",
@@ -36,7 +23,44 @@
           "title": "紧的二重并集缺口给出的三点空穴",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The two quantified deficit predicates express the lower bound and the attainment condition without assuming a finite maximum operator.",
+        "correspondence": {
+          "conclusion": "For a covering four-wise union downset, any two members miss at least three points. If some pair misses exactly three points, the family has a three-point hole.",
+          "correspondence": "The two quantified deficit predicates express the lower bound and the attainment condition without assuming a finite maximum operator.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "For a covering four-wise union downset, any two members miss at least three points. If some pair misses exactly three points, the family has a three-point hole.",
+          "reviewer": "site-review-reMosBRn1wLCAaOakMWW-4FzSZ_ehvIXsu-kvzZBnTI",
+          "scope": "Section 2, Observation 2.4, page 3",
+          "source_statement": "The two quantified deficit predicates express the lower bound and the attainment condition without assuming a finite maximum operator."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "7ebce6fe4e553a21deabce68c3278da67c77657165a73252846b3dcc521e8781",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fb4954ed2a160a6293845ed23ab44a532b9a5a802ce131ad11b8399a4f7652e0"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-d33694b8396620369fa9f6105a36a7c17d5155e8",
+        "reviewer": "site-review-reMosBRn1wLCAaOakMWW-4FzSZ_ehvIXsu-kvzZBnTI",
+        "source_sha256": "790a7a60d5fd2ed181a35cb40971b9afe0d79fb9f8cf3d27fae4749aa6508ae6",
+        "target_digest": "fdacb41bc76bc9ba4edbeab67bcdc5534fa6c09e58eb3c7abc1cd3de8bbd48cb"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 2, Observation 2.4, page 3",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "d33694b8396620369fa9f6105a36a7c17d5155e8",
+        "sha256": "790a7a60d5fd2ed181a35cb40971b9afe0d79fb9f8cf3d27fae4749aa6508ae6"
+      },
+      "state": "ready",
+      "target_digest": "fdacb41bc76bc9ba4edbeab67bcdc5534fa6c09e58eb3c7abc1cd3de8bbd48cb"
     }
   }
 }
