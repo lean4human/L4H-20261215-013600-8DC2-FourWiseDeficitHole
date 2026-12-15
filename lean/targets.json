@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DC2-FourWiseDeficitHole",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "fdacb41bc76bc9ba4edbeab67bcdc5534fa6c09e58eb3c7abc1cd3de8bbd48cb",
+      "source": {
+        "revision": "d33694b8396620369fa9f6105a36a7c17d5155e8",
+        "path": "README.md",
+        "sha256": "790a7a60d5fd2ed181a35cb40971b9afe0d79fb9f8cf3d27fae4749aa6508ae6",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 2, Observation 2.4, page 3",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a covering four-wise union downset, any two members miss at least three points. If some pair misses exactly three points, the family has a three-point hole.",
+          "title": "A three-point hole from a tight pair-union deficit",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "在覆盖四重并集下闭族中，任意两个成员的并集至少遗漏三点。若存在恰好遗漏三点的一对，则此族含有三点空穴。",
+          "title": "紧的二重并集缺口给出的三点空穴",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
